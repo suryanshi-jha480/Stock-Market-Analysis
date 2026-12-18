@@ -1,0 +1,89 @@
+body{
+    margin:0;
+    padding:0;
+    background-color:#000435;
+}
+h1{
+    text-align:center;
+    color:white;
+}
+
+.summary{
+    width:100%;
+}
+.para{
+    color:white;
+    font-size:0.8rem;
+    padding:1rem;
+}
+
+.buttons {
+    position: absolute;
+    top: 450px;
+    left: 150px;
+    display: flex;
+    gap: 8px;
+    z-index: 10;
+}
+
+.button {
+    color: white;
+    background-color: #0014A8;
+    border-radius: 15px;
+    font-weight: bold;
+    border: none;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+/* .stockList{
+    width:20%;
+    text-align:left;
+} */
+ .content{
+    display: grid;
+    grid-template-columns: 4fr 1fr;
+    grid-template-areas: "chartcontent stocklist";
+    gap: 300px;
+}
+
+.chartContent{
+    grid-area: chartcontent;
+}
+
+.stockList{
+    grid-area: stocklist;
+}
+.stockList{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 20%;
+    align-items: flex-end;
+}
+
+.stock-btn{
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width:100px;
+    background-color:#000080;
+    color:white;
+}
+.stock-btn:hover{
+    background-color:black;
+}
+
+
+.chartLine{
+    margin:1rem;
+    height: 400px;
+    background-color:#000080aa;
+    color:greenyellow;
+    position:relative;
+}
+
+#stockChart{
+    width: 80%;
+    height: 100%;
+}

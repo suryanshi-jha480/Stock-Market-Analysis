@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Project-Stock Market Analysis</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body> 
+    <!-- header -content- 2div
+    content- 2div - chartcontent, stocklist
+    chartcontent - chart, summary 
+    chart - chartline(canvas) , button-4buttons
+    chartline-canvatool , x-line,y-line
+    summary- div-span(companyName, companyprofit, profitValue), p
+
+    stockList - js through
+
+    chartjs, summaryapi -->
+    <div class="header">
+        <h1>Stock Market Analysis</h1>
+        <div class="content">
+            <div class="chartContent">
+            <div class="chart">
+                <div class="chartLine">
+                    <canvas id="stockChart"></canvas>
+                </div>
+                <div class="buttons">
+                    <button class="button month1">1 Months</button>
+                    <button class="button month3">3 Months</button>
+                    <button class="button year1">1 year</button>
+                    <button class="button year5">5 year</button>
+                </div>
+                <div class="xLine">
+
+                </div>
+                <div class="yLine">
+
+                </div>
+                <div class="summary">
+                    <span class="CompanyName"></span>
+                    <span class="CompanyProfit"></span>
+                    <span class="ProfitValue"></span>
+                    <p class="para"></p>
+                </div>
+            </div>
+            </div>
+            <div class="stockList">
+
+            </div>
+        </div>
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="chart.js"></script>
+<script src="script.js"></script>
+    
+    </body>
+</html>
